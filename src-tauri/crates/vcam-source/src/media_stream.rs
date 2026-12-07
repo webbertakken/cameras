@@ -43,6 +43,11 @@ pub(crate) struct VCamMediaStream {
     black_frame_count: std::sync::atomic::AtomicU64,
 }
 
+// SAFETY: the Media Foundation interfaces held here are free-threaded (FrameServer
+// calls them from MTA worker threads) and all mutable state is behind a Mutex or atomic.
+unsafe impl Send for VCamMediaStream {}
+unsafe impl Sync for VCamMediaStream {}
+
 impl VCamMediaStream {
     /// Create a new media stream.
     ///
