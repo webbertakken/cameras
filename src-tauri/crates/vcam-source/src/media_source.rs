@@ -117,6 +117,11 @@ pub(crate) struct VCamMediaSource {
     shutdown: AtomicBool,
 }
 
+// SAFETY: the Media Foundation interfaces held here are free-threaded (FrameServer
+// calls them from MTA worker threads) and all mutable state is behind a Mutex or atomic.
+unsafe impl Send for VCamMediaSource {}
+unsafe impl Sync for VCamMediaSource {}
+
 impl VCamMediaSource {
     /// Create a new media source with an empty attribute store.
     ///

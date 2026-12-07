@@ -32,6 +32,11 @@ pub(crate) struct VCamActivate {
     source: Mutex<Option<IMFMediaSourceEx>>,
 }
 
+// SAFETY: the Media Foundation interfaces held here are free-threaded (FrameServer
+// calls them from MTA worker threads) and all mutable state is behind a Mutex or atomic.
+unsafe impl Send for VCamActivate {}
+unsafe impl Sync for VCamActivate {}
+
 impl VCamActivate {
     /// Create a new activation object with an empty attribute store.
     pub(crate) fn new() -> windows_core::Result<Self> {
