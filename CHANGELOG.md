@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.2](https://github.com/webbertakken/cameras/compare/v0.8.1...v0.8.2) (2026-12-26)
+
+
+### Maintenance
+
+* check PR titles on pull_request ([#156](https://github.com/webbertakken/cameras/issues/156)) ([57311cb](https://github.com/webbertakken/cameras/commit/57311cbb6a16c83358929194752a272981c14f2d))
+
 ## [0.8.1](https://github.com/webbertakken/cameras/compare/v0.8.0...v0.8.1) (2026-12-21)
 
 
