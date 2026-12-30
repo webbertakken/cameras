@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.8.3](https://github.com/webbertakken/cameras/compare/v0.8.2...v0.8.3) (2026-12-30)
+
+
+### Maintenance
+
+* **deps:** update dependency tar to v8.2.1 [security] ([#158](https://github.com/webbertakken/cameras/issues/158)) ([950aebc](https://github.com/webbertakken/cameras/commit/950aebc069b94acced251c44a4f7a0779e29f091))
+* **deps:** update minimatch to 11.0.25 [security] ([#160](https://github.com/webbertakken/cameras/issues/160)) ([dcd194a](https://github.com/webbertakken/cameras/commit/dcd194a5735fd3fa3ad937968b8951c0456d644d))
+
 ## [0.8.2](https://github.com/webbertakken/cameras/compare/v0.8.1...v0.8.2) (2026-12-26)
 
 
